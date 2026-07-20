@@ -5,7 +5,6 @@ import {
   setFetchIsLoading,
   setSelectCourseName,
 } from '@/store/features/CourseSlice';
-import styles from './page.module.css';
 import SelectWorkouts from '@/components/SelectWorkouts/SelectWorkouts';
 import { useAppSelector } from '@/store/store';
 import { useParams } from 'next/navigation';
@@ -99,7 +98,7 @@ export default function WorkoutsPage() {
   }, [token, courseId]);
 
   return (
-    <div className={styles.workoutsPage}>
+    <div>
       <SelectWorkouts courseName={courseName} />
     </div>
   );
