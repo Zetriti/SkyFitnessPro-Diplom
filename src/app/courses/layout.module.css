@@ -25,3 +25,10 @@
     padding-right: calc(50% - 171px);
   }
 }
+
+@media (min-width: 427px) and (max-width: 1200px) {
+  .container {
+    padding-left: calc(50% - 375px);
+    padding-right: calc(50% - 375px);
+  }
+}
